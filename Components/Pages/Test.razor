@@ -1,0 +1,164 @@
+﻿@page "/test"
+
+<style>
+    body {
+        font-family: sans-serif;
+        background-color: #FFF0F5;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+      background-color: #ffffff;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .question {
+      margin-bottom: 25px;
+    }
+    .question h3 {
+      margin-bottom: 10px;
+    }
+    .question label {
+      display: block;
+      margin-bottom: 8px;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #0066cc;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005bb5;
+    }
+    #result {
+      margin-top: 30px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .btn-shadow {
+        padding: 12px 24px;
+        border: none;
+        background: white;
+        color: #333;
+        font-size: 14px;
+        font-weight: 500;
+        border-radius: 8px;
+        cursor: pointer;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+    }
+
+        .btn-shadow:hover {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            transform: translateY(-2px);
+        }
+  </style>
+<body>
+
+<header>
+  <h1>แบบทดสอบความรู้โรคติดต่อทางเพศสัมพันธ์</h1>
+</header>
+
+<div class="container">
+  <form id="quizForm">
+
+    <div class="question">
+      <h3>1. โรคติดต่อทางเพศสัมพันธ์ชนิดใดที่เกิดจากไวรัส?</h3>
+      <label><input type="radio" name="q1" value="0"> หนองในแท้</label>
+      <label><input type="radio" name="q1" value="1"> เริมที่อวัยวะเพศ</label>
+      <label><input type="radio" name="q1" value="0"> ซิฟิลิส</label>
+      <label><input type="radio" name="q1" value="0"> หนองในเทียม</label>
+    </div>
+
+    <div class="question">
+      <h3>2. วิธีใดช่วยลดความเสี่ยงในการติดโรคติดต่อทางเพศสัมพันธ์?</h3>
+      <label><input type="radio" name="q2" value="1"> ใช้ถุงยางอนามัยทุกครั้ง</label>
+      <label><input type="radio" name="q2" value="0"> ดื่มน้ำมากขึ้น</label>
+      <label><input type="radio" name="q2" value="0"> ล้างด้วยน้ำเปล่าหลังมีเพศสัมพันธ์</label>
+      <label><input type="radio" name="q2" value="0"> ออกกำลังกายสม่ำเสมอ</label>
+    </div>
+
+    <div class="question">
+      <h3>3. อาการของซิฟิลิสระยะแรกคืออะไร?</h3>
+      <label><input type="radio" name="q3" value="1"> แผลริมแข็งไม่เจ็บ</label>
+      <label><input type="radio" name="q3" value="0"> มีไข้สูงเฉียบพลัน</label>
+      <label><input type="radio" name="q3" value="0"> ปัสสาวะแสบขัด</label>
+      <label><input type="radio" name="q3" value="0"> ผื่นขึ้นตามตัวทันที</label>
+    </div>
+
+    <div class="question">
+      <h3>4. เชื้อ HIV มีผลต่อร่างกายอย่างไร?</h3>
+      <label><input type="radio" name="q4" value="1"> ทำลายระบบภูมิคุ้มกัน</label>
+      <label><input type="radio" name="q4" value="0"> ทำให้ร่างกายอ้วนขึ้น</label>
+      <label><input type="radio" name="q4" value="0"> ทำให้ปัสสาวะบ่อยขึ้น</label>
+      <label><input type="radio" name="q4" value="0"> ทำให้เกิดการอักเสบของข้อต่อ</label>
+    </div>
+
+    <div class="question">
+      <h3>5. โรคหูดหงอนไก่เกิดจากอะไร?</h3>
+      <label><input type="radio" name="q5" value="0"> เชื้อแบคทีเรีย</label>
+      <label><input type="radio" name="q5" value="0"> เชื้อรา</label>
+      <label><input type="radio" name="q5" value="1"> เชื้อไวรัส HPV</label>
+      <label><input type="radio" name="q5" value="0"> พยาธิ</label>
+    </div>
+
+    <button type="button" onclick="calculateScore()">ส่งคำตอบ</button>
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script>
+  function calculateScore() {
+    let score = 0;
+    const form = document.getElementById('quizForm');
+    const result = document.getElementById('result');
+    const totalQuestions = 5;
+
+    for (let i = 1; i <= totalQuestions; i++) {
+      const answer = form.querySelector('input[name="q' + i + '"]:checked');
+      if (answer) {
+        score += parseInt(answer.value);
+      }
+    }
+
+    let message = "";
+    if (score === totalQuestions) {
+      message = "เยี่ยมมาก! คุณตอบถูกทั้งหมด! 🎉";
+      result.style.color = "#228B22";
+    } else if (score >= 3) {
+      message = "คุณมีความรู้ในระดับดี (คะแนน: " + score + "/" + totalQuestions + ")";
+      result.style.color = "#cc9900";
+    } else {
+      message = "ควรศึกษาข้อมูลเพิ่มเติมนะครับ (คะแนน: " + score + "/" + totalQuestions + ")";
+      result.style.color = "#cc0000";
+    }
+
+    result.textContent = message;
+  }
+</script>
+
+    <a href="/"><button class="btn-shadow">กลับหน้าแรก</button></a>
+    <footer>
+        &copy; 2025 ข้อมูลเพื่อการศึกษาและป้องกันโรคติดต่อทางเพศสัมพันธ์
+    </footer>
+</body>

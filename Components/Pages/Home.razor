@@ -1,0 +1,129 @@
+﻿@page "/"
+
+<style>
+    body {
+        font-family: sans-serif;
+        background-color: #FFF0F5;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 2rem;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 3rem;
+        color: #e63946;
+        margin-bottom: 1rem;
+    }
+
+    .card-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        justify-content: center;
+        margin-top: 2rem;
+    }
+
+    .card {
+        background-color: white;
+        padding: 1.5rem;
+        border-radius: 1rem;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        width: 280px;
+        transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card h2 {
+        font-size: 1.3rem;
+        color: #1d3557;
+        margin-bottom: 0.5rem;
+    }
+
+    .card p {
+        font-size: 0.95rem;
+        color: #555;
+    }
+
+    .btn-shadow {
+            padding: 12px 24px;
+            border: none;
+            background: white;
+            color: #333;
+            font-size: 14px;
+            font-weight: 500;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+       .btn-shadow:hover {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            transform: translateY(-2px);
+        }
+
+</style>
+
+<div class="container">
+    <img src="./Images/logo.png" alt="Logo SaveLove" width="128px" />
+    <h1>SaveLove</h1>
+    <p>แอปให้ความรู้เกี่ยวกับโรคติดต่อทางเพศสัมพันธ์</p>
+
+    <div class="card-grid">
+
+        <div class="card" >
+            <h2>1. ข้อมูลพื้นฐาน</h2>
+            <p>เรียนรู้พื้นฐานเกี่ยวกับโรคติดต่อทางเพศสัมพันธ์</p>    
+            <a href="std-data"><button class="btn-shadow">กดเลย!</button></a>
+        </div>
+         
+
+        <div class="card">
+            <h2>2. ข้อมูลโรคแต่ละชนิด</h2>
+            <p>เจาะลึกโรคที่สำคัญ เช่น HIV, หนองใน ฯลฯ</p>       
+             <a href="std-types"><button class="btn-shadow">กดเลย!</button></a>
+        </div>
+       
+
+        <div class="card">
+            <h2>3. ตรวจสอบความเสี่ยง</h2>
+            <p>ประเมินพฤติกรรมเพื่อดูความเสี่ยงในการติดเชื้อ</p> 
+            <a href="cys"><button class="btn-shadow">กดเลย!</button></a>
+        </div>
+
+
+        <div class="card">
+            <h2>4. แบบทดสอบ</h2>
+            <p>แบบสอบถามวัดความเข้าใจเกี่ยวกับโรค</p>         
+             <a href="test"><button class="btn-shadow">กดเลย!</button></a>
+        </div>
+       
+
+        <div class="card">
+            <h2>5. สถานที่ให้บริการ</h2>
+            <p>ค้นหาคลินิกหรือโรงพยาบาลใกล้คุณ</p>
+            <a href="map"><button class="btn-shadow">กดเลย!</button></a>
+        </div>
+        
+
+        <div class="card">
+            <h2>6. ข้อมูลผู้จัดทำ</h2>
+            <p>แนะนำทีมผู้พัฒนาและวัตถุประสงค์ของแอป</p>
+            <a href="data"><button class="btn-shadow">กดเลย!</button></a>
+        </div>
+       
+
+    </div>
+</div>
+<footer>
+    &copy; 2025 ข้อมูลเพื่อการศึกษาและป้องกันโรคติดต่อทางเพศสัมพันธ์
+</footer>

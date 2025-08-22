@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\Images\channels4_profile.jpg
+wwwroot\Images\logo.png
+wwwroot\index.html
+D:\new\SaveLovePJ\SaveLove\wwwroot\css\app.css
+D:\new\SaveLovePJ\SaveLove\wwwroot\css\bootstrap\bootstrap.min.css
+D:\new\SaveLovePJ\SaveLove\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\new\SaveLovePJ\SaveLove\wwwroot\index.html

@@ -1,0 +1,164 @@
+﻿@page "/cys"
+
+ <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #ffffff;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    .question label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+    .question select {
+      width: 100%;
+      padding: 8px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #0066cc;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005bb5;
+    }
+    #result {
+      margin-top: 30px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+      color: #006600;
+    }
+
+    .btn-shadow {
+        padding: 12px 24px;
+        border: none;
+        background: white;
+        color: #333;
+        font-size: 14px;
+        font-weight: 500;
+        border-radius: 8px;
+        cursor: pointer;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+    }
+
+        .btn-shadow:hover {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            transform: translateY(-2px);
+        }
+  </style>
+<body>
+
+<header>
+  <h1>แบบประเมินความเสี่ยงโรคติดต่อทางเพศสัมพันธ์</h1>
+</header>
+
+<div class="container">
+  <form id="riskForm">
+    <div class="question">
+      <label>1. คุณเคยมีเพศสัมพันธ์โดยไม่ใช้ถุงยางอนามัยหรือไม่?</label>
+      <select name="q1">
+        <option value="0">ไม่เคย</option>
+        <option value="1">บางครั้ง</option>
+        <option value="2">บ่อยครั้ง</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>2. มีคู่นอนหลายคนในช่วง 6 เดือนที่ผ่านมา?</label>
+      <select name="q2">
+        <option value="0">ไม่มี</option>
+        <option value="1">1-2 คน</option>
+        <option value="2">มากกว่า 2 คน</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>3. คุณหรือคู่ของคุณเคยติดโรคติดต่อทางเพศ?</label>
+      <select name="q3">
+        <option value="0">ไม่เคย</option>
+        <option value="2">เคย</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>4. มีอาการผิดปกติ เช่น แผล ตกขาวผิดปกติ คัน หรือปัสสาวะแสบ?</label>
+      <select name="q4">
+        <option value="0">ไม่มี</option>
+        <option value="2">มี</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>5. เคยใช้เข็มฉีดยาร่วมกับผู้อื่น?</label>
+      <select name="q5">
+        <option value="0">ไม่เคย</option>
+        <option value="2">เคย</option>
+      </select>
+    </div>
+
+    <button type="button" onclick="calculateRisk()">ประเมินความเสี่ยง</button>
+  </form>
+
+  <div id="result"></div>
+</div>
+
+<script>
+  function calculateRisk() {
+    const form = document.getElementById("riskForm");
+    const selects = form.querySelectorAll("select");
+    let totalScore = 0;
+
+    selects.forEach(select => {
+      totalScore += parseInt(select.value);
+    });
+
+    const result = document.getElementById("result");
+
+    if (totalScore <= 2) {
+      result.textContent = "คุณมีความเสี่ยงต่ำ โปรดรักษาสุขภาพและป้องกันเสมอ";
+      result.style.color = "#228B22";
+    } else if (totalScore <= 5) {
+      result.textContent = "คุณมีความเสี่ยงปานกลาง แนะนำให้พบแพทย์เพื่อตรวจเพิ่มเติม";
+      result.style.color = "#cc9900";
+    } else {
+      result.textContent = "คุณมีความเสี่ยงสูง ควรเข้ารับการตรวจโดยแพทย์โดยเร็วที่สุด";
+      result.style.color = "#cc0000";
+    }
+  }
+</script>
+
+    <a href="/"><button class="btn-shadow">กดเลย!</button></a>
+</body>

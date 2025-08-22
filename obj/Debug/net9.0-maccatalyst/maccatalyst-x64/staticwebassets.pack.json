@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\new\\SaveLovePJ\\SaveLove\\obj\\Debug\\net9.0-maccatalyst\\maccatalyst-x64\\scopedcss\\bundle\\SaveLove.styles.css",
+      "PackagePath": "staticwebassets\\SaveLove.styles.css"
+    },
+    {
+      "Id": "D:\\new\\SaveLovePJ\\SaveLove\\wwwroot\\Images\\channels4_profile.jpg",
+      "PackagePath": "staticwebassets\\Images\\channels4_profile.jpg"
+    },
+    {
+      "Id": "D:\\new\\SaveLovePJ\\SaveLove\\wwwroot\\Images\\logo.png",
+      "PackagePath": "staticwebassets\\Images\\logo.png"
+    },
+    {
+      "Id": "D:\\new\\SaveLovePJ\\SaveLove\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "D:\\new\\SaveLovePJ\\SaveLove\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\new\\SaveLovePJ\\SaveLove\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\new\\SaveLovePJ\\SaveLove\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-maccatalyst\\maccatalyst-x64\\staticwebassets\\msbuild.SaveLove.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-maccatalyst\\maccatalyst-x64\\staticwebassets\\msbuild.SaveLove.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-maccatalyst\\maccatalyst-x64\\staticwebassets\\msbuild.build.SaveLove.props",
+      "PackagePath": "build\\SaveLove.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-maccatalyst\\maccatalyst-x64\\staticwebassets\\msbuild.buildMultiTargeting.SaveLove.props",
+      "PackagePath": "buildMultiTargeting\\SaveLove.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-maccatalyst\\maccatalyst-x64\\staticwebassets\\msbuild.buildTransitive.SaveLove.props",
+      "PackagePath": "buildTransitive\\SaveLove.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

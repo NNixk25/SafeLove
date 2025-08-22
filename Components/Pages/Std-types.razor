@@ -1,0 +1,222 @@
+﻿@page "/std-types"
+
+<style>
+    body {
+        font-family: sans-serif;
+        background-color: #FFF0F5;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+      background-color: #ffffff;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+        background: #fff;
+        padding: 20px;
+        width: 90%;
+        border-radius: 16px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        text-align: left;
+        animation: fadeIn 0.3s ease;
+    }
+
+        .card h2 {
+            margin-top: 0;
+            color: #0066cc;
+        }
+
+    .close-btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 8px 16px;
+        background: #ccc;
+        border-radius: 6px;
+        cursor: pointer;
+        text-align: center;
+    }
+
+        .close-btn:hover {
+            background: #aaa;
+        }
+
+    .card p {
+      line-height: 1.6;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #888;
+    }
+
+    .btn-shadow {
+        padding: 12px 24px;
+        border: none;
+        background: white;
+        color: #333;
+        font-size: 14px;
+        font-weight: 500;
+        border-radius: 8px;
+        cursor: pointer;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+    }
+
+        .btn-shadow:hover {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            transform: translateY(-2px);
+        }
+
+    .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.4);
+        display: none; /* ซ่อนเริ่มต้น */
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+    }
+
+    button {
+        padding: 10px 20px;
+        background-color: #DDA0DD;
+        color: white;
+        font-size: 16px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+        button:hover {
+            background-color: #DDA0DD
+
+  </style>
+<body>
+
+<header>
+  <h1>ให้ความรู้เกี่ยวกับโรคติดต่อทางเพศสัมพันธ์</h1>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>ซิฟิลิส (Syphilis)</h2>
+    <p>ซิฟิลิสเป็นโรคติดต่อทางเพศที่เกิดจากเชื้อแบคทีเรีย Treponema pallidum มีอาการหลายระยะ เช่น แผลริมแข็ง ผื่นตามร่างกาย หากไม่รักษาอาจลุกลามไปยังระบบประสาทและหัวใจได้</p>
+            <button onclick="openPopup('popup1')">ดูข้อมูลเพิ่มเติม</button>
+
+            <div class="overlay" id="popup1">
+                <div class="card">
+                    <h2>โรคซิฟิลิส</h2>
+                    <p>
+                        โรงพยาบาลศูนย์ระดับจังหวัด ให้บริการตรวจรักษาโรคติดต่อทางเพศสัมพันธ์และเอชไอวี
+                        <br>เวลาทำการคลินิกนิรนาม: จันทร์–ศุกร์ 08:30–14:00
+                    </p>
+                    <div class="close-btn" onclick="closePopup('popup1')">ปิด</div>
+                </div>
+            </div>
+  </div>
+
+  <div class="card">
+    <h2>หนองในแท้ (Gonorrhea)</h2>
+    <p>เกิดจากเชื้อแบคทีเรีย Neisseria gonorrhoeae มีอาการปัสสาวะแสบขัด ตกขาวผิดปกติ อาจไม่มีอาการในผู้หญิง หากปล่อยไว้อาจทำให้เป็นหมันได้</p>
+            <button onclick="openPopup('popup2')">ดูข้อมูลเพิ่มเติม</button>
+
+            <div class="overlay" id="popup2">
+                <div class="card">
+                    <h2>โรคซิฟิลิส</h2>
+                    <p>
+                        โรงพยาบาลศูนย์ระดับจังหวัด ให้บริการตรวจรักษาโรคติดต่อทางเพศสัมพันธ์และเอชไอวี
+                        <br>เวลาทำการคลินิกนิรนาม: จันทร์–ศุกร์ 08:30–14:00
+                    </p>
+                    <div class="close-btn" onclick="closePopup('popup2')">ปิด</div>
+                </div>
+            </div>
+  </div>
+
+  <div class="card">
+    <h2>หูดหงอนไก่ (Genital Warts)</h2>
+    <p>เกิดจากเชื้อไวรัส HPV มีลักษณะเป็นติ่งเนื้อหรือหูดที่อวัยวะเพศ ติดต่อจากการมีเพศสัมพันธ์โดยไม่ป้องกัน สามารถรักษาได้ด้วยการจี้ ตัด หรือใช้ยา</p>
+            <button onclick="openPopup('popup3')">ดูข้อมูลเพิ่มเติม</button>
+
+            <div class="overlay" id="popup3">
+                <div class="card">
+                    <h2>โรคซิฟิลิส</h2>
+                    <p>
+                        โรงพยาบาลศูนย์ระดับจังหวัด ให้บริการตรวจรักษาโรคติดต่อทางเพศสัมพันธ์และเอชไอวี
+                        <br>เวลาทำการคลินิกนิรนาม: จันทร์–ศุกร์ 08:30–14:00
+                    </p>
+                    <div class="close-btn" onclick="closePopup('popup3')">ปิด</div>
+                </div>
+            </div>
+  </div>
+
+  <div class="card">
+    <h2>เริมที่อวัยวะเพศ (Genital Herpes)</h2>
+    <p>เกิดจากเชื้อไวรัส Herpes simplex type 2 ทำให้เกิดตุ่มใสที่อวัยวะเพศ เจ็บปวด ติดต่อได้ง่ายและกลับมาเป็นซ้ำได้</p>
+            <button onclick="openPopup('popup4')">ดูข้อมูลเพิ่มเติม</button>
+
+            <div class="overlay" id="popup4">
+                <div class="card">
+                    <h2>โรคซิฟิลิส</h2>
+                    <p>
+                        โรงพยาบาลศูนย์ระดับจังหวัด ให้บริการตรวจรักษาโรคติดต่อทางเพศสัมพันธ์และเอชไอวี
+                        <br>เวลาทำการคลินิกนิรนาม: จันทร์–ศุกร์ 08:30–14:00
+                    </p>
+                    <div class="close-btn" onclick="closePopup('popup4')">ปิด</div>
+                </div>
+            </div>
+  </div>
+
+  <div class="card">
+    <h2>เอชไอวี (HIV/AIDS)</h2>
+    <p>ไวรัสที่ทำลายระบบภูมิคุ้มกัน ทำให้ติดเชื้ออื่นได้ง่าย ติดต่อผ่านเลือด เพศสัมพันธ์ และแม่สู่ลูก การใช้ถุงยางอนามัยและไม่ใช้เข็มร่วมกันคือการป้องกันที่ดีที่สุด</p>
+            <button onclick="openPopup('popup5')">ดูข้อมูลเพิ่มเติม</button>
+
+            <div class="overlay" id="popup5">
+                <div class="card">
+                    <h2>โรคซิฟิลิส</h2>
+                    <p>
+                        โรงพยาบาลศูนย์ระดับจังหวัด ให้บริการตรวจรักษาโรคติดต่อทางเพศสัมพันธ์และเอชไอวี
+                        <br>เวลาทำการคลินิกนิรนาม: จันทร์–ศุกร์ 08:30–14:00
+                    </p>
+                    <div class="close-btn" onclick="closePopup('popup5')">ปิด</div>
+                </div>
+            </div>
+  </div>
+
+</div>
+
+    <a href="/"><button class="btn-shadow">กดเลย!</button></a>
+
+
+    <script>
+        function openPopup(id) {
+          document.getElementById(id).style.display = "flex";
+        }
+        function closePopup(id) {
+          document.getElementById(id).style.display = "none";
+        }
+    </script>
+
+<footer>
+  &copy; 2025 ข้อมูลเพื่อการศึกษาและป้องกันโรคติดต่อทางเพศสัมพันธ์
+</footer>
+
+</body>
+
