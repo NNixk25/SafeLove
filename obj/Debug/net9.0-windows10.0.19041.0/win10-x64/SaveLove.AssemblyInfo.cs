@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SaveLove")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+9ed81bf9962e64fd2593f6bdccebdff9023eec27")]
 [assembly: System.Reflection.AssemblyProductAttribute("SaveLove")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SaveLove")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

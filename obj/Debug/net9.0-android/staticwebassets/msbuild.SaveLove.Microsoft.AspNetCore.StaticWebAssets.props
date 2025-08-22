@@ -132,12 +132,12 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName>ScopedCss</AssetTraitName>
       <AssetTraitValue>ApplicationBundle</AssetTraitValue>
-      <Fingerprint>unyyb1s866</Fingerprint>
-      <Integrity>+jJTfoPQDi0s8tSj87idZMv/lVGc76LRblLs943R/NQ=</Integrity>
+      <Fingerprint>4wsjui4ggf</Fingerprint>
+      <Integrity>/EAFh/eBRkWaBzGAvkjdmSTMk4DpiozyhNkiR9Oa5u8=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <FileLength>5481</FileLength>
-      <LastWriteTime>Tue, 29 Jul 2025 14:21:51 GMT</LastWriteTime>
+      <FileLength>6936</FileLength>
+      <LastWriteTime>Fri, 22 Aug 2025 08:58:01 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\SaveLove.styles.css'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>

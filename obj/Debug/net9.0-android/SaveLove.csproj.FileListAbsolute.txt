@@ -20,8 +20,6 @@ D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\scopedcss\bundle\SaveLove.st
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\scopedcss\projectbundle\SaveLove.bundle.scp.css
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\dwrpimt1zn-6gzpyzhau4.gz
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\ez0pseo4ae-8inm30yfxf.gz
-D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\h0l7etmb7s-unyyb1s866.gz
-D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\3s0yi19b34-unyyb1s866.gz
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\staticwebassets.build.json
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\staticwebassets.build.json.cache
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\staticwebassets.development.json
@@ -35,8 +33,6 @@ D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\staticwebassets.pack.json
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\staticwebassets.upToDateCheck.txt
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\publish\dwrpimt1zn-6gzpyzhau4.br
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\publish\ez0pseo4ae-8inm30yfxf.br
-D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\publish\h0l7etmb7s-unyyb1s866.br
-D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\publish\3s0yi19b34-unyyb1s866.br
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\staticwebassets.publish.json
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\staticwebassets.publish.endpoints.json
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\_CompileBindingJava.FileList.txt
@@ -971,11 +967,9 @@ D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\android\src\mono\com\google\
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\android\src\mono\com\google\android\material\textfield\TextInputLayout_OnEndIconChangedListenerImplementor.java
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\android\src\mono\MonoPackageManager_Resources.java
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\AboutAssets.txt
-D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\SaveLove.unyyb1s866.bundle.scp.css.gz
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\css\bootstrap\bootstrap.min.css.gz
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\css\bootstrap\bootstrap.min.css.map.gz
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\SaveLove.styles.css.gz
-D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\SaveLove.unyyb1s866.bundle.scp.css.br
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\css\bootstrap\bootstrap.min.css.br
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\css\bootstrap\bootstrap.min.css.map.br
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\SaveLove.styles.css.br
@@ -984,7 +978,6 @@ D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\index.html.br
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\css\app.css.gz
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\index.html.gz
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\SaveLove.styles.css
-D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\SaveLove.unyyb1s866.bundle.scp.css
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\css\app.css
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\css\bootstrap\bootstrap.min.css
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\css\bootstrap\bootstrap.min.css.map
@@ -1459,3 +1452,12 @@ D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\pzba2xgpgh-jghvt7
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\publish\pzba2xgpgh-jghvt7olko.br
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\w84zt9bh5v-92hqjeamqw.gz
 D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\publish\w84zt9bh5v-92hqjeamqw.br
+D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\scopedcss\Components\Pages\Home.razor.rz.scp.css
+D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\h0l7etmb7s-4wsjui4ggf.gz
+D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\3s0yi19b34-4wsjui4ggf.gz
+D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\publish\h0l7etmb7s-4wsjui4ggf.br
+D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\compressed\publish\3s0yi19b34-4wsjui4ggf.br
+D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\SaveLove.sourcelink.json
+D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\SaveLove.4wsjui4ggf.bundle.scp.css.gz
+D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\SaveLove.4wsjui4ggf.bundle.scp.css.br
+D:\new\SaveLovePJ\SaveLove\obj\Debug\net9.0-android\assets\wwwroot\SaveLove.4wsjui4ggf.bundle.scp.css

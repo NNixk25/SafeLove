@@ -112,12 +112,12 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>mgm7atapdb</Fingerprint>
-      <Integrity>dive63kOt5MNoNkFBAr8MjU8fYxB5yYV8BurudKGpjg=</Integrity>
+      <Fingerprint>92hqjeamqw</Fingerprint>
+      <Integrity>HxyXuD5SpmW644lUtLfxjwl+pDzcDeMmHh6CWilsOzs=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <FileLength>849</FileLength>
-      <LastWriteTime>Tue, 29 Jul 2025 14:20:28 GMT</LastWriteTime>
+      <FileLength>850</FileLength>
+      <LastWriteTime>Fri, 22 Aug 2025 08:43:16 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\SaveLove.styles.css'))">
@@ -132,12 +132,12 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName>ScopedCss</AssetTraitName>
       <AssetTraitValue>ApplicationBundle</AssetTraitValue>
-      <Fingerprint>unyyb1s866</Fingerprint>
-      <Integrity>+jJTfoPQDi0s8tSj87idZMv/lVGc76LRblLs943R/NQ=</Integrity>
+      <Fingerprint>ngly9edf85</Fingerprint>
+      <Integrity>J9JZEiVdkEY3CfY1VvlbqHwDQISC2Qvm99HMie7Bk2k=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <FileLength>5481</FileLength>
-      <LastWriteTime>Tue, 29 Jul 2025 14:22:01 GMT</LastWriteTime>
+      <FileLength>5528</FileLength>
+      <LastWriteTime>Fri, 22 Aug 2025 08:56:55 GMT</LastWriteTime>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\SaveLove.styles.css'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>
